@@ -1,0 +1,74 @@
+[
+  {
+    "id": "mercury",
+    "starId": "sun",
+    "name": "Mercury",
+    "distance": 0.08,
+    "size": 0.003,
+    "color": "#888888",
+    "speed": 2.4
+  },
+  {
+    "id": "venus",
+    "starId": "sun",
+    "name": "Venus",
+    "distance": 0.12,
+    "size": 0.006,
+    "color": "#E3BB76",
+    "speed": 1.8
+  },
+  {
+    "id": "earth",
+    "starId": "sun",
+    "name": "Earth",
+    "distance": 0.17,
+    "size": 0.007,
+    "color": "#4B9CD3",
+    "speed": 1.2
+  },
+  {
+    "id": "mars",
+    "starId": "sun",
+    "name": "Mars",
+    "distance": 0.22,
+    "size": 0.005,
+    "color": "#C1440E",
+    "speed": 1.0
+  },
+  {
+    "id": "jupiter",
+    "starId": "sun",
+    "name": "Jupiter",
+    "distance": 0.31,
+    "size": 0.016,
+    "color": "#D4A373",
+    "speed": 0.5
+  },
+  {
+    "id": "saturn",
+    "starId": "sun",
+    "name": "Saturn",
+    "distance": 0.40,
+    "size": 0.013,
+    "color": "#E2C792",
+    "speed": 0.3
+  },
+  {
+    "id": "uranus",
+    "starId": "sun",
+    "name": "Uranus",
+    "distance": 0.48,
+    "size": 0.009,
+    "color": "#A0E0E6",
+    "speed": 0.2
+  },
+  {
+    "id": "neptune",
+    "starId": "sun",
+    "name": "Neptune",
+    "distance": 0.56,
+    "size": 0.008,
+    "color": "#3F54BA",
+    "speed": 0.1
+  }
+]
